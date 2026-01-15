@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NewsBite - AI News Summarizer
 
 ## About
@@ -99,3 +100,6 @@ Make sure to configure your environment variables in your deployment platform.
 ## License
 
 This project is open source and available under the MIT License.
+=======
+# news_bite
+>>>>>>> 070a857590d232fd729310ce5166ed1586365c14
